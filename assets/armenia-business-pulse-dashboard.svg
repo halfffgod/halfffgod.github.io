@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">Armenia Business Pulse dashboard preview</title>
+<desc id="desc">A stylized Power BI dashboard preview with snapshot KPIs, cumulative payment comparison, payment composition, and taxpayer location bars.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef4e9"/><stop offset="1" stop-color="#dfeadf"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7d77e"/><stop offset="1" stop-color="#78a77a"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#20382d" flood-opacity=".10"/></filter>
+</defs>
+<rect width="960" height="560" rx="28" fill="url(#bg)"/>
+<rect x="35" y="30" width="890" height="500" rx="20" fill="#fbfcf9" stroke="#dce6da" filter="url(#shadow)"/>
+<rect x="35" y="30" width="890" height="66" rx="20" fill="#18343a"/>
+<path d="M35 76h890v20H35z" fill="#18343a"/>
+<circle cx="68" cy="63" r="6" fill="#b8d982"/><circle cx="88" cy="63" r="6" fill="#8bb78b"/><circle cx="108" cy="63" r="6" fill="#688d78"/>
+<text x="140" y="58" fill="#f6f8f2" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1">ARMENIA BUSINESS PULSE</text>
+<text x="140" y="78" fill="#b8c9bd" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">MARKET &amp; COMPANY INTELLIGENCE</text>
+<rect x="780" y="48" width="112" height="29" rx="8" fill="#2d4c4c"/><text x="836" y="67" text-anchor="middle" fill="#d9eeae" font-family="Arial,sans-serif" font-size="11" font-weight="700">2026 Q3</text>
+<text x="65" y="127" fill="#718078" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">EXECUTIVE OVERVIEW</text>
+<g filter="url(#shadow)">
+ <rect x="65" y="145" width="196" height="88" rx="12" fill="#fff" stroke="#e7ece5"/>
+ <rect x="278" y="145" width="196" height="88" rx="12" fill="#fff" stroke="#e7ece5"/>
+ <rect x="491" y="145" width="196" height="88" rx="12" fill="#fff" stroke="#e7ece5"/>
+ <rect x="704" y="145" width="190" height="88" rx="12" fill="#eff5e8" stroke="#dce8d2"/>
+</g>
+<g font-family="Arial,sans-serif"><text x="84" y="171" fill="#7b8980" font-size="10" font-weight="700" letter-spacing="1">TOTAL PAYMENTS</text><text x="84" y="207" fill="#20363a" font-size="26" font-weight="700">AMD 1.64B</text>
+<text x="297" y="171" fill="#7b8980" font-size="10" font-weight="700" letter-spacing="1">TAXPAYERS</text><text x="297" y="207" fill="#20363a" font-size="26" font-weight="700">1,000</text>
+<text x="510" y="171" fill="#7b8980" font-size="10" font-weight="700" letter-spacing="1">AVG. PAYMENTS</text><text x="510" y="207" fill="#20363a" font-size="26" font-weight="700">AMD 1.64M</text>
+<text x="723" y="171" fill="#6b8067" font-size="10" font-weight="700" letter-spacing="1">SNAPSHOTS</text><text x="723" y="207" fill="#34513e" font-size="25" font-weight="700">Q2 ↔ Q3</text></g>
+<rect x="65" y="253" width="510" height="235" rx="13" fill="#fff" stroke="#e7ece5"/>
+<text x="88" y="282" fill="#334b47" font-family="Arial,sans-serif" font-size="13" font-weight="700">Cumulative payments by snapshot</text>
+<text x="88" y="301" fill="#8b9890" font-family="Arial,sans-serif" font-size="10">Published year-to-date totals · AMD</text>
+<g stroke="#edf1eb" stroke-width="1"><path d="M100 345H545M100 385H545M100 425H545M100 465H545"/></g>
+<g font-family="Arial,sans-serif" font-size="10" fill="#89958d"><text x="88" y="349">1.6B</text><text x="88" y="389">1.2B</text><text x="88" y="429">0.8B</text><text x="88" y="469">0.4B</text></g>
+<path d="M145 432 L315 382 L490 332" fill="none" stroke="#79a96d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M145 432 L315 382 L490 332 L490 465 L145 465Z" fill="#b9d991" opacity=".20"/>
+<g fill="#fff" stroke="#6e9d66" stroke-width="4"><circle cx="145" cy="432" r="7"/><circle cx="315" cy="382" r="7"/><circle cx="490" cy="332" r="7"/></g>
+<g fill="#596b60" font-family="Arial,sans-serif" font-size="11"><text x="135" y="484">Q1</text><text x="305" y="484">Q2</text><text x="480" y="484">Q3</text></g>
+<rect x="595" y="253" width="299" height="235" rx="13" fill="#fff" stroke="#e7ece5"/>
+<text x="619" y="282" fill="#334b47" font-family="Arial,sans-serif" font-size="13" font-weight="700">Payment composition</text>
+<circle cx="704" cy="382" r="58" fill="none" stroke="#e8eee5" stroke-width="20"/>
+<circle cx="704" cy="382" r="58" fill="none" stroke="#83aa6b" stroke-width="20" stroke-dasharray="218 146" transform="rotate(-90 704 382)"/>
+<circle cx="704" cy="382" r="58" fill="none" stroke="#b9d48b" stroke-width="20" stroke-dasharray="92 272" stroke-dashoffset="-218" transform="rotate(-90 704 382)"/>
+<circle cx="704" cy="382" r="58" fill="none" stroke="#4d7770" stroke-width="20" stroke-dasharray="54 310" stroke-dashoffset="-310" transform="rotate(-90 704 382)"/>
+<g font-family="Arial,sans-serif" font-size="10" fill="#68796e"><circle cx="790" cy="354" r="5" fill="#83aa6b"/><text x="803" y="358">Tax authority</text><circle cx="790" cy="380" r="5" fill="#b9d48b"/><text x="803" y="384">Customs</text><circle cx="790" cy="406" r="5" fill="#4d7770"/><text x="803" y="410">Other</text></g>
+<text x="704" y="379" text-anchor="middle" fill="#253e3b" font-family="Arial,sans-serif" font-size="17" font-weight="700">Q3</text><text x="704" y="395" text-anchor="middle" fill="#829087" font-family="Arial,sans-serif" font-size="9">2026</text>
+<text x="65" y="514" fill="#819087" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3">PYTHON ETL  ·  DUCKDB  ·  SQL  ·  POWER BI</text>
+<text x="894" y="514" text-anchor="end" fill="#819087" font-family="Arial,sans-serif" font-size="9">MVP PREVIEW</text>
+</svg>
